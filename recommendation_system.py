@@ -5,7 +5,7 @@ Description: A content-based recommendation system that suggests
 items based on user preferences using similarity scoring.
 """
 
-# Sample dataset (Movies with genres)
+
 items = {
     "Inception": ["Sci-Fi", "Thriller"],
     "Interstellar": ["Sci-Fi", "Drama"],
@@ -52,5 +52,6 @@ def main():
 
     print("\n✨ Thank you for using the Recommendation System!")
 
-# Run the program
+
 main()
+
